@@ -13,3 +13,6 @@ jest.setup.js
 package.json
 package-lock.json
 *.test.js
+*.md
+.assetsignore
+.gitignore
