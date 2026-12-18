@@ -21,12 +21,13 @@ const navigationData = {
             label: 'Services',
             link: 'services.html',
             hasDropdown: true,
-            pages: ['services.html', 'consultation.html', 'virtual-lessons.html', 'private-lessons.html', 'day-training.html'],
+            pages: ['services.html', 'consultation.html', 'virtual-lessons.html', 'private-lessons.html', 'day-training.html', 'scent-behavior.html'],
             dropdownItems: [
                 { label: 'Consultation', link: 'consultation.html' },
                 { label: 'Virtual Lessons', link: 'virtual-lessons.html' },
                 { label: 'Private Lessons', link: 'private-lessons.html' },
-                { label: 'Day Training', link: 'day-training.html' }
+                { label: 'Day Training', link: 'day-training.html' },
+                { label: 'Scent & Behavior Class', link: 'scent-behavior.html' }
             ]
         },
         {

@@ -2905,3 +2905,216 @@ body.page-consultation .page-hero p {
     0%, 100% { transform: translateY(0); }
     50%       { transform: translateY(-8px); }
 }
+
+/* ===================================
+   New Class Feature (Scent & Canine Behavior)
+   =================================== */
+.new-class-feature {
+  background-color: var(--color-background-alt);
+  padding: var(--spacing-lg) var(--container-padding) 0;
+}
+
+.new-class-feature--services {
+  background-color: var(--color-background);
+  padding: var(--spacing-2xl) var(--container-padding);
+}
+
+.new-class-card {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-xl);
+  background-color: var(--color-background);
+  border: 2px solid var(--color-border);
+  border-left: 6px solid var(--color-sage);
+  border-radius: var(--border-radius-xl);
+  padding: var(--spacing-xl) var(--spacing-xl);
+  box-shadow: var(--shadow-md);
+}
+
+.new-class-text {
+  flex: 1 1 auto;
+}
+
+.new-class-pill {
+  display: inline-block;
+  font-family: var(--font-family-accent);
+  font-size: 0.75rem;
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #fff;
+  background-color: var(--color-sage);
+  padding: 0.3rem 0.9rem;
+  border-radius: var(--border-radius-full);
+  margin-bottom: var(--spacing-sm);
+}
+
+.new-class-card h2 {
+  font-size: 2.1rem;
+  color: var(--color-primary);
+  margin: 0 0 var(--spacing-sm);
+  text-align: left;
+}
+
+.new-class-card h2::after {
+  display: none;
+}
+
+.new-class-card p {
+  color: var(--color-text-light);
+  font-size: 1.15rem;
+  line-height: 1.7;
+  margin: 0 0 var(--spacing-xs);
+}
+
+.new-class-card .new-class-meta {
+  font-family: var(--font-family-accent);
+  font-size: 0.85rem;
+  font-weight: var(--font-weight-medium);
+  letter-spacing: 0.04em;
+  color: var(--color-brown);
+  margin-top: var(--spacing-sm);
+}
+
+.new-class-card .new-class-location {
+  font-style: italic;
+  color: var(--color-text-muted);
+  margin-bottom: 0;
+}
+
+.new-class-actions {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.new-class-actions .btn {
+  margin-top: 0;
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .new-class-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-lg);
+    padding: var(--spacing-lg);
+  }
+
+  .new-class-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  .new-class-card h2 {
+    font-size: 1.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .new-class-actions .btn {
+    width: 100%;
+  }
+}
+
+/* Scent & Canine Behavior page */
+body.page-scent-behavior .page-hero {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+    url('../assets/hero/services.jpg');
+  background-size: cover;
+  background-position: 60% 45%;
+}
+
+body.page-scent-behavior .page-hero .new-class-pill {
+  position: relative;
+  z-index: 2;
+}
+
+.page-scent-behavior .scent-intro,
+.page-scent-behavior .scent-location {
+  color: var(--color-text-light);
+  font-size: 1.3rem;
+  line-height: 1.8;
+  margin-bottom: var(--spacing-md);
+}
+
+.page-scent-behavior .benefits-list li strong {
+  color: var(--color-text);
+}
+
+.scent-details-list {
+  list-style: none;
+  padding: 0;
+  margin: var(--spacing-md) auto 0;
+  max-width: 700px;
+}
+
+.scent-details-list li {
+  color: var(--color-text-light);
+  font-size: 1.2rem;
+  line-height: 1.7;
+  padding: var(--spacing-xs) 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.scent-details-list li:last-child {
+  border-bottom: none;
+}
+
+.scent-details-list strong {
+  color: var(--color-text);
+}
+
+.scent-reserve {
+  margin: var(--spacing-xl) 0 var(--spacing-2xl);
+  text-align: center;
+  background: linear-gradient(135deg, rgba(166, 124, 82, 0.95) 0%, rgba(156, 175, 136, 0.9) 100%);
+  border-radius: var(--border-radius-xl);
+  padding: var(--spacing-xl);
+}
+
+.scent-reserve h3 {
+  color: var(--color-cream);
+  font-size: 2rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.scent-reserve p {
+  color: var(--color-cream);
+  font-size: 1.2rem;
+  line-height: 1.7;
+  max-width: 760px;
+  margin: 0 auto var(--spacing-sm);
+}
+
+.scent-reserve .scent-contact {
+  font-family: var(--font-family-accent);
+  font-size: 1rem;
+  margin: var(--spacing-md) auto var(--spacing-lg);
+}
+
+.scent-reserve .scent-contact a {
+  color: #fff;
+  font-weight: var(--font-weight-semibold);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.scent-reserve .scent-contact span {
+  margin: 0 0.5rem;
+}
+
+.scent-reserve .btn-primary {
+  background-color: var(--color-cream);
+  color: var(--color-text);
+}
+
+.scent-reserve .btn-primary:hover {
+  background-color: #fff;
+  color: var(--color-text);
+}
