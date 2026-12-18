@@ -1384,7 +1384,8 @@ body.page-services .service-card p {
   transition: color var(--transition-base);
 }
 
-.contact-hero-item a, p {
+.contact-hero-item a,
+.contact-hero-item p {
   margin-top: 2rem;
   font-size: 1.5rem;
 }

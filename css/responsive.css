@@ -2035,3 +2035,204 @@
     font-size: 1rem;
   }
 }
+
+/* ===================================
+   Site-wide scale & spacing polish (Dec 2026)
+   =================================== */
+
+/* One fluid root size instead of 22px desktop: everything sized in rem
+   now reads comfortably at 100% zoom and scales smoothly between screens. */
+html {
+  font-size: clamp(16px, 0.45vw + 11.5px, 18px) !important;
+}
+
+/* Logo: show only the artwork (the source image has lots of transparent
+   space around it), so it sits snugly in a shorter header. */
+:root {
+  --logo-h: clamp(48px, 3vw + 26px, 92px);
+}
+
+.nav-brand a {
+  display: block !important;
+  overflow: hidden;
+  height: var(--logo-h);
+  width: calc(var(--logo-h) * 637 / 394);
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.nav-brand .logo {
+  height: calc(var(--logo-h) * 1024 / 394) !important;
+  width: auto !important;
+  max-width: none !important;
+  margin: calc(var(--logo-h) * -258 / 394) 0 0 calc(var(--logo-h) * -188 / 394) !important;
+  display: block;
+}
+
+@media (min-width: 769px) {
+  .nav-container {
+    padding: 0.6rem clamp(1rem, 3vw, 3.5rem) !important;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --logo-h: 46px;
+  }
+}
+
+/* Headings: proportional, fluid sizes */
+section h2 {
+  font-size: clamp(1.85rem, 1.1rem + 1.9vw, 3rem);
+}
+
+.page-hero h1 {
+  font-size: clamp(1.6rem, 6.4vw, 4.5rem) !important;
+}
+
+.page-hero {
+  min-height: clamp(240px, 26vw, 400px);
+  padding-top: clamp(2.5rem, 5vw, 5rem);
+  padding-bottom: clamp(2.5rem, 5vw, 5rem);
+}
+
+@media (min-width: 769px) {
+  .rotating-text,
+  .static-text {
+    font-size: clamp(2.4rem, 4.4vw, 3.6rem);
+  }
+}
+
+/* Consistent, moderate section spacing */
+section {
+  padding-top: clamp(2.5rem, 4.5vw, 4.5rem);
+  padding-bottom: clamp(2.5rem, 4.5vw, 4.5rem);
+}
+
+/* Shared content width so section edges line up */
+.services-overview .service-cards,
+.services-detail .service-cards,
+.new-class-card,
+.carousel-wrapper,
+.testimonial-grid,
+.experience-grid,
+.resource-grid {
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Service cards: icon scaled to the card, never taller than needed */
+.service-icon {
+  width: clamp(64px, 4.5vw, 84px);
+  height: clamp(64px, 4.5vw, 84px);
+}
+
+.service-icon .service-icon-img {
+  width: 70% !important;
+  height: 70% !important;
+}
+
+.service-icon .service-icon-img[src*="adoption_consultation"],
+.service-icon .service-icon-img[src*="virtual_lessons"] {
+  width: 110% !important;
+  height: 110% !important;
+}
+
+.service-icon .service-icon-img[src*="day_training"] {
+  width: 125% !important;
+  height: 125% !important;
+}
+
+.service-icon .service-icon-img[src*="private_lessons"] {
+  width: 95% !important;
+  height: 95% !important;
+}
+
+/* About page stats: cards fill their columns instead of floating apart */
+.experience-grid {
+  column-gap: var(--spacing-lg);
+}
+
+/* Carousel dots: small dots, not 44px circles */
+.carousel-dot {
+  min-width: 0;
+  min-height: 0;
+}
+
+/* Footer: tidy columns, two-column quick links, less empty height */
+.main-footer {
+  padding-top: clamp(2rem, 3.5vw, 3.5rem);
+  padding-bottom: 1.25rem;
+  margin-top: 0;
+}
+
+.footer-container {
+  max-width: 1400px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--spacing-lg) var(--spacing-xl);
+  align-items: start;
+}
+
+.footer-section h3 {
+  margin-bottom: 0.75rem;
+}
+
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  column-gap: 2.5rem;
+  row-gap: 0.25rem;
+  padding-left: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin: 0;
+  padding: 0;
+}
+
+.footer-links a {
+  min-height: 34px;
+  padding: 0;
+}
+
+.contact-info {
+  gap: 0.25rem;
+}
+
+.contact-info .contact-item {
+  margin: 0;
+  display: block;
+  line-height: 34px;
+}
+
+.footer-bottom {
+  margin-top: var(--spacing-lg);
+  padding-top: var(--spacing-md);
+}
+
+.section-intro {
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Hero headline: both words share one baseline */
+@media (min-width: 769px) {
+  .animated-headline {
+    align-items: baseline !important;
+  }
+
+  .rotating-text-wrapper {
+    vertical-align: baseline;
+  }
+}
+
+.rotating-text,
+.static-text {
+  line-height: 1.2;
+}
