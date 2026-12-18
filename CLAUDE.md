@@ -8,8 +8,8 @@ Git remote: https://github.com/Yeshualamite/choice-k9 (branch `main`).
 Publish right after every change; no need to ask Yeshu first. From this folder run:
 
 ```
-npx wrangler pages deploy . --project-name choicek9 --branch main
+node tools/deploy.mjs
 ```
 
-`.assetsignore` keeps dev files (node_modules, tests, configs, etc.) out of the deploy.
+`tools/deploy.mjs` publishes only the committed site files, leaving out what `.assetsignore` lists (wrangler itself ignores that file). Commit before publishing.
 If wrangler is not signed in, run `npx wrangler login` and let Yeshu finish the sign-in.
