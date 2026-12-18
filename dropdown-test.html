@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dropdown Test</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    
+    <style>
+        body {
+            padding: 2rem;
+            font-family: var(--font-family-base);
+        }
+        .test-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .test-section {
+            margin: 3rem 0;
+            padding: 2rem;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+        }
+        .status {
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+        .success { background: #d4edda; color: #155724; }
+        .info { background: #d1ecf1; color: #0c5460; }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <h1>Dropdown Menu Test</h1>
+        
+        <div class="status info">
+            <strong>Instructions:</strong> Hover over the "Services" menu item below to test the dropdown.
+        </div>
+        
+        <div class="test-section">
+            <h2>Test 1: Navigation with Dropdown</h2>
+            <nav class="main-nav">
+                <div class="nav-container">
+                    <div class="nav-brand">
+                        <a href="index.html">
+                            <span class="brand-name">Choice K9 Academy</span>
+                        </a>
+                    </div>
+                    
+                    <ul class="nav-menu">
+                        <li class="nav-item">
+                            <a href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item has-dropdown">
+                            <a href="services.html">Services</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="consultation.html">Consultation</a></li>
+                                <li><a href="virtual-lessons.html">Virtual Lessons</a></li>
+                                <li><a href="private-lessons.html">Private Lessons</a></li>
+                                <li><a href="day-training.html">Day Training</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+        
+        <div class="test-section">
+            <h2>Test 2: Standalone Dropdown</h2>
+            <p>Testing dropdown in isolation:</p>
+            <div style="padding: 2rem; background: #f5f5f5;">
+                <div class="has-dropdown" style="display: inline-block;">
+                    <a href="#" style="padding: 0.75rem 1.5rem; background: var(--color-primary); color: white; text-decoration: none; border-radius: 4px;">
+                        Hover Me
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">Option 1</a></li>
+                        <li><a href="#">Option 2</a></li>
+                        <li><a href="#">Option 3</a></li>
+                        <li><a href="#">Option 4</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="test-section">
+            <h2>Checklist</h2>
+            <ul style="list-style: none; padding: 0;">
+                <li style="padding: 0.5rem; margin: 0.5rem 0; background: #f8f9fa; border-left: 4px solid #007bff;">
+                    ✓ Dropdown appears smoothly when hovering over "Services"
+                </li>
+                <li style="padding: 0.5rem; margin: 0.5rem 0; background: #f8f9fa; border-left: 4px solid #007bff;">
+                    ✓ Text is centered and fully visible (no clipping)
+                </li>
+                <li style="padding: 0.5rem; margin: 0.5rem 0; background: #f8f9fa; border-left: 4px solid #007bff;">
+                    ✓ No white flash or text color issues
+                </li>
+                <li style="padding: 0.5rem; margin: 0.5rem 0; background: #f8f9fa; border-left: 4px solid #007bff;">
+                    ✓ Background doesn't cover text during animation
+                </li>
+                <li style="padding: 0.5rem; margin: 0.5rem 0; background: #f8f9fa; border-left: 4px solid #007bff;">
+                    ✓ Hover state shows brown background with cream text
+                </li>
+                <li style="padding: 0.5rem; margin: 0.5rem 0; background: #f8f9fa; border-left: 4px solid #007bff;">
+                    ✓ Dropdown closes smoothly when mouse leaves
+                </li>
+                <li style="padding: 0.5rem; margin: 0.5rem 0; background: #f8f9fa; border-left: 4px solid #007bff;">
+                    ✓ No flickering or layering issues
+                </li>
+            </ul>
+        </div>
+        
+        <div class="test-section">
+            <h2>Expected Behavior</h2>
+            <ol>
+                <li><strong>On Hover:</strong> Dropdown fades in and slides down smoothly</li>
+                <li><strong>Text:</strong> Always visible, properly aligned, no clipping</li>
+                <li><strong>Background:</strong> Solid, no transparency issues</li>
+                <li><strong>Hover Items:</strong> Brown background (#a67c52) with cream text</li>
+                <li><strong>Animation:</strong> Smooth 0.3s transition, no flicker</li>
+                <li><strong>On Leave:</strong> Dropdown fades out smoothly</li>
+            </ol>
+        </div>
+        
+        <div class="status success">
+            <strong>✓ If all items in the checklist work correctly, the dropdown is fixed!</strong>
+        </div>
+    </div>
+</body>
+</html>

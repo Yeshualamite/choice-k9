@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Review your ChoiceK9 Academy selections and complete your enrollment.">
+    <meta name="robots" content="noindex">
+
+    <title>Enrollment Review - ChoiceK9 Academy</title>
+
+    <!-- Google Fonts - Modern Boho Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/icons-enhanced.css">
+    <link rel="stylesheet" href="css/academy.css">
+</head>
+<body class="page-academy">
+    <!-- Navigation -->
+    <div data-header></div>
+
+    <main>
+        <div class="ak-back-wrap">
+            <a href="catalog.html" class="ak-back-link" aria-label="Continue browsing the catalog">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+                <span>Continue browsing</span>
+            </a>
+        </div>
+        <section class="ak-hero">
+            <div class="ak-hero-inner">
+                <span class="ak-eyebrow">Enrollment Review</span>
+                <h1>Review &amp; Enroll</h1>
+                <p class="ak-lead">Confirm your selections, add your details, and submit. This is a registration request — I'll personally follow up about next steps.</p>
+            </div>
+        </section>
+
+        <section class="ak-section">
+            <div class="ak-enroll-layout">
+                <!-- LEFT: selections + cost -->
+                <div>
+                    <div class="ak-panel">
+                        <h2><span class="ak-step">1.</span>Your Selections</h2>
+                        <div data-cart-list></div>
+                    </div>
+
+                    <div class="ak-panel" data-cost-panel>
+                        <h2>Cost Summary</h2>
+                        <div class="ak-cost-summary" data-cost-summary></div>
+                        <div data-quarter-warn></div>
+                        <p class="ak-cost-note">Credits represent training commitment — not an exact timeline. Final scheduling (quarters &amp; class modes) is confirmed during your consultation. Maximum 15 credits per quarter.</p>
+                    </div>
+                </div>
+
+                <!-- RIGHT: student info + admissions code -->
+                <div>
+                    <div class="ak-panel">
+                        <div id="form-message" class="form-message" role="alert" aria-live="polite"></div>
+
+                        <form id="enroll-form" class="contact-form" novalidate>
+                            <h2><span class="ak-step">2.</span>Student Information</h2>
+
+                            <div class="form-group">
+                                <label for="ownerName">Your Name <span class="required" aria-label="required">*</span></label>
+                                <input type="text" id="ownerName" name="name" required aria-required="true" placeholder="First &amp; last name" autocomplete="name">
+                            </div>
+                            <div class="form-group">
+                                <label for="ownerEmail">Email <span class="required" aria-label="required">*</span></label>
+                                <input type="email" id="ownerEmail" name="email" required aria-required="true" placeholder="you@example.com" autocomplete="email">
+                            </div>
+                            <div class="form-group">
+                                <label for="ownerPhone">Phone <span class="ak-optional">(optional)</span></label>
+                                <input type="tel" id="ownerPhone" name="phone" placeholder="360-555-1234" autocomplete="tel">
+                            </div>
+                            <div class="form-group">
+                                <label for="ownerComment">Comment <span class="ak-optional">(optional)</span></label>
+                                <textarea id="ownerComment" name="comment" placeholder="Tell me about your dog, your goals, or any questions…"></textarea>
+                            </div>
+
+                            <h2 style="margin-top:2.25rem;"><span class="ak-step">3.</span>Admissions &amp; Enrollment</h2>
+                            <p style="color:var(--color-text-light); font-size:1rem;">Before enrollment, every dog completes <strong>admissions</strong> — a short consultation that makes sure the program is the right fit. Have an enrollment code from your consultation? Enter it below. New here? Check the box to continue without one and I'll reach out to schedule your consultation.</p>
+
+                            <div class="ak-code-block">
+                                <div class="form-group" style="margin-bottom:0;">
+                                    <label for="enrollmentCode">Enrollment Code</label>
+                                    <input type="text" id="enrollmentCode" name="enrollmentCode" placeholder="Enter your code" autocomplete="off" autocapitalize="none" spellcheck="false">
+                                </div>
+                                <p class="ak-code-valid" data-code-valid>✓ Code accepted — welcome aboard!</p>
+                                <p class="ak-code-error" data-code-error>Enrollment code not working? <a href="contact.html">Contact me.</a> If this is your first enrollment, continue without a code.</p>
+
+                                <label class="ak-checkbox-line">
+                                    <input type="checkbox" id="noCode" name="noCode">
+                                    <span>I don't have an enrollment code yet</span>
+                                </label>
+                            </div>
+
+                            <!-- Honeypot -->
+                            <input type="checkbox" name="botcheck" style="display:none;" aria-hidden="true" tabindex="-1">
+
+                            <button type="submit" class="btn btn-primary" id="enrollSubmit" style="margin-top:1.75rem; width:100%;">Submit Enrollment</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p class="contact-info">
+                    <span class="contact-item">Phone: <a href="tel:+13602393413">360-239-3413</a></span>
+                    <span class="contact-item">Email: <a href="mailto:training@choicek9.com">training@choicek9.com</a></span>
+                </p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/17daYNnjc5/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <img src="assets/icons/facebook.svg" alt="Facebook icon">
+                    </a>
+                    <a href="https://www.instagram.com/choicek9academy" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <img src="assets/icons/instagram.svg" alt="Instagram icon">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Choice K9 Academy. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Confirmation Popup (reused site pattern) -->
+    <div id="form-popup" class="form-popup" role="dialog" aria-modal="true" aria-labelledby="popup-title" aria-hidden="true">
+        <div class="form-popup-backdrop"></div>
+        <div class="form-popup-card">
+            <div class="form-popup-icon" id="popup-icon"></div>
+            <h2 class="form-popup-title" id="popup-title"></h2>
+            <p class="form-popup-message" id="popup-message"></p>
+            <button class="btn btn-primary form-popup-close" id="popup-close">Continue</button>
+        </div>
+    </div>
+
+    <script src="js/header.js?v=ck9b"></script>
+    <script src="js/navigation.min.js"></script>
+    <script src="js/academy-data.js?v=ck9b"></script>
+    <script src="js/academy-cart.js?v=ck9b"></script>
+    <script src="js/academy-ui.js?v=ck9b"></script>
+    <script src="js/academy-enroll.js?v=ck9b"></script>
+</body>
+</html>

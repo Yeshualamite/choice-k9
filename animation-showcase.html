@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation Showcase - Choice K9 Academy</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/icons-enhanced.css">
+    
+    <style>
+        .showcase-section {
+            padding: 4rem 2rem;
+            border-bottom: 2px solid var(--color-border);
+        }
+        .showcase-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .demo-box {
+            background: var(--color-background);
+            border: 2px solid var(--color-border);
+            border-radius: var(--border-radius-lg);
+            padding: 2rem;
+            text-align: center;
+            min-height: 200px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .animation-label {
+            font-family: var(--font-family-accent);
+            font-size: 0.9rem;
+            color: var(--color-text-muted);
+            margin-top: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="index.html">
+                    <img src="assets/logo/light/transparent/IMG_20251130_003407_175.png" alt="Choice K9 Academy Logo" class="logo">
+                    <span class="brand-name">Choice K9 Academy</span>
+                </a>
+            </div>
+            
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html">Back to Home</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero" style="min-height: 400px;">
+            <div class="hero-content">
+                <h1>Animation Showcase</h1>
+                <p class="hero-subheadline">Explore all the interactive effects and animations</p>
+            </div>
+        </section>
+
+        <!-- Scroll Animations -->
+        <section class="showcase-section">
+            <div class="container">
+                <h2 class="animate-on-scroll fade-in-up">Scroll-Triggered Animations</h2>
+                <p class="section-intro animate-on-scroll fade-in-up stagger-1">These elements animate as you scroll down the page</p>
+                
+                <div class="showcase-grid">
+                    <div class="demo-box animate-on-scroll fade-in-up stagger-1">
+                        <h3>Fade In Up</h3>
+                        <p class="animation-label">Scroll Animation</p>
+                    </div>
+                    <div class="demo-box animate-on-scroll fade-in-down stagger-2">
+                        <h3>Fade In Down</h3>
+                        <p class="animation-label">Scroll Animation</p>
+                    </div>
+                    <div class="demo-box animate-on-scroll fade-in-left stagger-3">
+                        <h3>Fade In Left</h3>
+                        <p class="animation-label">Scroll Animation</p>
+                    </div>
+                    <div class="demo-box animate-on-scroll fade-in-right stagger-4">
+                        <h3>Fade In Right</h3>
+                        <p class="animation-label">Scroll Animation</p>
+                    </div>
+                    <div class="demo-box animate-on-scroll scale-in stagger-5">
+                        <h3>Scale In</h3>
+                        <p class="animation-label">Scroll Animation</p>
+                    </div>
+                    <div class="demo-box animate-on-scroll rotate-in stagger-6">
+                        <h3>Rotate In</h3>
+                        <p class="animation-label">Scroll Animation</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hover Effects -->
+        <section class="showcase-section" style="background: var(--color-background-alt);">
+            <div class="container">
+                <h2 class="animate-on-scroll fade-in-up">Hover Effects</h2>
+                <p class="section-intro animate-on-scroll fade-in-up stagger-1">Hover over these elements to see the effects</p>
+                
+                <div class="showcase-grid">
+                    <div class="service-card">
+                        <img src="assets/dogs/stock/IMG_20251130_010049_607.jpg" alt="Demo" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                        <h3>Service Card</h3>
+                        <p>Hover for lift & glow</p>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <img src="assets/dogs/client/IMG_20250717_133626_742.jpg" alt="Demo" class="client-photo">
+                        <p class="testimonial-text">Testimonial card with quote animation</p>
+                        <p class="client-name">Hover Me</p>
+                    </div>
+                    
+                    <div class="experience-card">
+                        <h3>100+</h3>
+                        <p>Experience Card<br>Number Animation</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Button Effects -->
+        <section class="showcase-section">
+            <div class="container">
+                <h2 class="animate-on-scroll fade-in-up">Button Effects</h2>
+                <p class="section-intro animate-on-scroll fade-in-up stagger-1">Interactive button animations</p>
+                
+                <div style="display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap; margin-top: 2rem;">
+                    <button class="btn btn-primary">Primary Button<br><small style="font-size: 0.7rem; opacity: 0.8;">Ripple & Magnetic</small></button>
+                    <button class="btn btn-secondary">Secondary Button<br><small style="font-size: 0.7rem; opacity: 0.8;">Fill Animation</small></button>
+                    <button class="btn btn-outline">Outline Button<br><small style="font-size: 0.7rem; opacity: 0.8;">Background Fill</small></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Form Animations -->
+        <section class="showcase-section" style="background: var(--color-background-alt);">
+            <div class="container">
+                <h2 class="animate-on-scroll fade-in-up">Form Animations</h2>
+                <p class="section-intro animate-on-scroll fade-in-up stagger-1">Focus and validation effects</p>
+                
+                <div style="max-width: 600px; margin: 2rem auto;">
+                    <div class="form-group">
+                        <label class="form-label">Name</label>
+                        <input type="text" class="form-input" placeholder="Focus me for glow effect">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-input" placeholder="Type and blur for validation">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-textarea" placeholder="Focus for animation"></textarea>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Icon Effects -->
+        <section class="showcase-section">
+            <div class="container">
+                <h2 class="animate-on-scroll fade-in-up">Icon Animations</h2>
+                <p class="section-intro animate-on-scroll fade-in-up stagger-1">Hover over icons to see effects</p>
+                
+                <div class="quick-links-grid" style="max-width: 900px; margin: 2rem auto;">
+                    <a href="#" class="quick-link-card">
+                        <div class="quick-link-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path d="M12 6v6l4 2"></path>
+                            </svg>
+                        </div>
+                        <h3>Icon Bounce</h3>
+                        <p>Hover to see bounce effect</p>
+                    </a>
+                    
+                    <a href="#" class="quick-link-card">
+                        <div class="quick-link-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                        </div>
+                        <h3>Icon Glow</h3>
+                        <p>Hover to see glow effect</p>
+                    </a>
+                    
+                    <a href="#" class="quick-link-card">
+                        <div class="quick-link-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                            </svg>
+                        </div>
+                        <h3>Icon Rotate</h3>
+                        <p>Hover to see rotation</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Text Effects -->
+        <section class="showcase-section" style="background: var(--color-background-alt);">
+            <div class="container">
+                <h2 class="animate-on-scroll fade-in-up">Text Effects</h2>
+                <p class="section-intro animate-on-scroll fade-in-up stagger-1">Various text animation styles</p>
+                
+                <div style="text-align: center; margin-top: 3rem;">
+                    <h1 class="text-shimmer" style="font-size: 3rem; margin-bottom: 2rem;">Shimmer Text Effect</h1>
+                    <h2 class="text-gradient" style="font-size: 2.5rem; margin-bottom: 2rem;">Gradient Text Effect</h2>
+                    <p style="font-size: 1.5rem; color: var(--color-primary);">Animated underlines on hover</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- List Animations -->
+        <section class="showcase-section">
+            <div class="container">
+                <h2 class="animate-on-scroll fade-in-up">List Animations</h2>
+                <p class="section-intro animate-on-scroll fade-in-up stagger-1">Staggered list item reveals</p>
+                
+                <div style="max-width: 700px; margin: 2rem auto;">
+                    <ul class="benefits-list">
+                        <li>First item with animated checkmark</li>
+                        <li>Second item fades in after first</li>
+                        <li>Third item continues the sequence</li>
+                        <li>Fourth item with hover effect</li>
+                        <li>Fifth item completes the animation</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Performance Note -->
+        <section class="cta-section">
+            <div class="container">
+                <h2>All Animations Are Performance-Optimized</h2>
+                <p>60fps target • GPU accelerated • Accessibility-friendly • Mobile-optimized</p>
+                <a href="index.html" class="btn btn-primary">Back to Home</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Animation Showcase</h3>
+                <p>This page demonstrates all the interactive effects implemented across the website.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Features</h3>
+                <ul class="footer-links">
+                    <li><a href="#scroll">Scroll Animations</a></li>
+                    <li><a href="#hover">Hover Effects</a></li>
+                    <li><a href="#buttons">Button Effects</a></li>
+                    <li><a href="#forms">Form Animations</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Back to Site</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Choice K9 Academy. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/navigation.min.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>

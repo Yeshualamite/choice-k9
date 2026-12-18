@@ -1,0 +1,1853 @@
+/* ===================================
+   Mobile-First Responsive Design
+   =================================== */
+
+/* Mobile devices (default styles in main.css and components.css) */
+/* Styles are mobile-first, so base styles apply to mobile */
+
+/* ===================================
+   Tablet (768px and up)
+   =================================== */
+@media (min-width: 768px) {
+  /* Logo responsive adjustments for tablets */
+  .logo {
+    height: 260px;
+    margin: -35px 0 -35px 25px;
+  }
+  
+  /* Typography */
+  h1 {
+    font-size: 3.75rem;
+  }
+  
+  h2 {
+    font-size: 3rem;
+  }
+  
+  h3 {
+    font-size: 2rem;
+  }
+  
+  /* Hero Section */
+  .hero {
+    min-height: 600px;
+  }
+  
+  .hero h1 {
+    font-size: 3.6rem;
+  }
+  
+  .hero-subheadline {
+    font-size: 1.3rem;
+  }
+  
+  /* Service Cards */
+  .service-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  /* Testimonials */
+  .testimonial-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  /* Resources */
+  .resource-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ===================================
+   Desktop (1024px and up)
+   =================================== */
+@media (min-width: 1024px) {
+  /* Typography */
+  h1 {
+    font-size: 4rem;
+  }
+  
+  h2 {
+    font-size: 3.25rem;
+  }
+  
+  /* Hero Section */
+  .hero {
+    min-height: 650px;
+  }
+  
+  .hero h1 {
+    font-size: 4.25rem;
+  }
+  
+  .hero-subheadline {
+    font-size: 1.35rem;
+  }
+  
+  /* Service Cards */
+  .service-cards {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  /* Testimonials */
+  .testimonial-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Resources */
+  .resource-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* ===================================
+   Narrow Desktop (769px to 1023px)
+   =================================== */
+@media (min-width: 769px) and (max-width: 1023px) {
+  .nav-item a {
+    font-size: 2rem;
+    padding: var(--spacing-sm) var(--spacing-sm);
+  }
+  
+  .nav-item a::after {
+    width: 0 !important;
+    display: none;
+  }
+  
+  .nav-menu {
+    gap: var(--spacing-sm);
+  }
+}
+
+/* ===================================
+   Large Desktop (1400px and up)
+   =================================== */
+@media (min-width: 1400px) {
+  /* Logo responsive adjustments for large screens */
+  .logo {
+    height: 364px;
+    margin: -50px 0 -50px 40px;
+  }
+}
+
+/* ===================================
+   Extra Large Desktop (1920px and up)
+   =================================== */
+@media (min-width: 1920px) {
+  /* Logo responsive adjustments for extra large screens */
+  .logo {
+    height: 416px;
+    margin: -60px 0 -60px 50px;
+  }
+}
+
+/* ===================================
+   Tablet Responsive (1024px and below)
+   =================================== */
+@media (max-width: 1024px) {
+  /* Typography scaling for tablet */
+  :root {
+    --font-size-base: 20px;
+  }
+  
+  h1 {
+    font-size: 3.5rem;
+  }
+  
+  h2 {
+    font-size: 2.8rem;
+  }
+  
+  h3 {
+    font-size: 2.2rem;
+  }
+  
+  h4 {
+    font-size: 1.7rem;
+  }
+  
+  h5 {
+    font-size: 1.4rem;
+  }
+  
+  h6 {
+    font-size: 1.2rem;
+  }
+  
+  /* Reduce container padding */
+  :root {
+    --container-padding: 1.5rem;
+  }
+  
+  .container {
+    padding-left: var(--container-padding);
+    padding-right: var(--container-padding);
+  }
+  
+  /* Navbar dropdown text sizing */
+  .dropdown-menu li a {
+    font-size: 0.9rem;
+    padding: 0.75rem 1.25rem;
+  }
+  
+  /* Hero adjustments */
+  .hero h1 {
+    font-size: 3.5rem;
+  }
+  
+  .hero-subheadline {
+    font-size: 1.5rem;
+  }
+  
+  .page-hero h1 {
+    font-size: 4.5rem;
+  }
+  
+  .page-hero .hero-subheadline {
+    font-size: 1.5rem;
+  }
+  
+  /* Service cards - 2 columns on tablet */
+  .service-cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+  }
+  
+  /* Content sections */
+  section {
+    padding: var(--spacing-xl) 0;
+  }
+  
+  section h2 {
+    font-size: 3.5rem;
+  }
+  
+  .section-intro {
+    font-size: 1.2rem;
+  }
+}
+
+/* ===================================
+   Mobile Navigation (768px and below)
+   =================================== */
+@media (max-width: 768px) {
+  /* Typography scaling for mobile */
+  :root {
+    --font-size-base: 18px;
+  }
+  
+  h1 {
+    font-size: 2.5rem;
+  }
+  
+  h2 {
+    font-size: 2rem;
+  }
+  
+  h3 {
+    font-size: 1.6rem;
+  }
+  
+  h4 {
+    font-size: 1.3rem;
+  }
+  
+  h5 {
+    font-size: 1.15rem;
+  }
+  
+  h6 {
+    font-size: 1rem;
+  }
+  
+  /* Reduce container padding for mobile */
+  :root {
+    --container-padding: 1rem;
+  }
+  
+  .container {
+    padding-left: var(--container-padding);
+    padding-right: var(--container-padding);
+  }
+  
+  /* Logo responsive adjustments */
+  .logo {
+    height: clamp(130px, 26vw, 182px);
+    max-width: 65vw;
+    margin: 0;
+  }
+  
+  .nav-brand {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    max-width: 50%;
+  }
+  
+  .nav-brand a {
+    margin: 0;
+    padding: 0;
+  }
+  
+  .nav-container {
+    position: relative;
+    padding: 1rem 1rem 1rem 1rem;
+    min-height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow: visible;
+  }
+  
+  /* Show hamburger menu */
+  .hamburger {
+    display: flex;
+    position: relative;
+    z-index: 10;
+    flex-shrink: 0;
+  }
+  
+  /* Hide navigation menu by default */
+  .nav-menu {
+    position: fixed;
+    top: var(--nav-height, 80px);
+    left: 0;
+    right: 0;
+    background-color: var(--color-background);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: var(--spacing-lg) var(--spacing-md);
+    box-shadow: var(--shadow-lg);
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: all var(--transition-base);
+  }
+  
+  /* Show menu when active */
+  .nav-menu.active {
+    max-height: 500px;
+    opacity: 1;
+  }
+
+  /* Keep the hamburger on the left and the utility icons (search + cart)
+     on the right of the bar — they are no longer trapped in the drawer. */
+  .nav-container {
+    justify-content: flex-start;
+    gap: 0.5rem;
+  }
+  .nav-cluster {
+    margin-left: auto;
+    gap: 0;
+  }
+  .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.15rem;
+    z-index: 10;
+  }
+  .nav-actions .nav-icon-link {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+  }
+  
+  .nav-item {
+    border-bottom: 1px solid var(--color-border);
+  }
+  
+  .nav-item:last-child {
+    border-bottom: none;
+  }
+  
+  .nav-item a {
+    padding: var(--spacing-md);
+    font-size: 1.8rem;
+    text-decoration: none;
+    border: none;
+  }
+  
+  .nav-item a::before,
+  .nav-item a::after {
+    display: none !important;
+  }
+  
+  .nav-item a:hover,
+  .nav-item a:focus,
+  .nav-item a:active {
+    text-decoration: none;
+    border-bottom: none;
+    outline: none;
+  }
+  
+  /* Mobile dropdown — block keeps Services the same visual height as
+     sibling items; flex-column was making it expand to its full anchor
+     height while others were clipped at the nav-menu flow height. */
+  .has-dropdown {
+    display: block;
+  }
+  
+  .dropdown-menu {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+    min-width: auto;
+    background-color: transparent;
+    display: none;
+  }
+  
+  .has-dropdown.active .dropdown-menu {
+    display: block;
+  }
+  
+  .dropdown-menu li {
+    margin: 0;
+  }
+  
+  .dropdown-menu li a {
+    padding: var(--spacing-sm) var(--spacing-md) var(--spacing-sm) var(--spacing-xl);
+    margin: 0;
+    border-radius: 0;
+    font-size: 1.3rem;
+  }
+  
+  /* Hamburger animation */
+  .hamburger.active .hamburger-line:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+  }
+  
+  .hamburger.active .hamburger-line:nth-child(2) {
+    opacity: 0;
+  }
+  
+  .hamburger.active .hamburger-line:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -7px);
+  }
+  
+  /* Mobile hero */
+  .hero {
+    min-height: 450px;
+    padding: var(--spacing-xl) var(--container-padding);
+  }
+  
+  .hero-content {
+    padding: var(--spacing-lg) var(--spacing-sm);
+  }
+  
+  .hero h1 {
+    font-size: 2rem;
+  }
+  
+  .hero-subheadline {
+    font-size: 1rem;
+  }
+  
+  .hero-signature {
+    font-size: 1.8rem;
+  }
+  
+  /* Page hero mobile */
+  .page-hero {
+    min-height: 350px;
+    padding: var(--spacing-xl) var(--container-padding);
+  }
+  
+  .page-hero h1 {
+    font-size: 2.5rem;
+  }
+  
+  .page-hero .hero-subheadline {
+    font-size: 1rem;
+  }
+  
+  /* Mobile sections */
+  section {
+    padding: var(--spacing-xl) 0;
+  }
+  
+  section h2 {
+    font-size: 2.5rem;
+  }
+  
+  .section-intro {
+    font-size: 1rem;
+    padding: 0 var(--spacing-sm);
+  }
+  
+  /* Mobile cards - single column */
+  .service-cards,
+  .testimonial-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+    padding: 0 var(--spacing-sm);
+  }
+  
+  .service-card h3 {
+    font-size: 1.3rem;
+  }
+  
+  .service-card p {
+    font-size: 1rem;
+  }
+
+  .resource-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+  }
+  
+  /* Mobile footer */
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+  }
+  
+  .footer-section h3 {
+    font-size: 1.3rem;
+  }
+  
+  .contact-item,
+  .footer-links a {
+    font-size: 0.95rem;
+  }
+  
+  /* Contact info grid - 2x2 on mobile */
+  .contact-info-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-sm);
+  }
+  
+  .contact-info-item h3 {
+    font-size: 1.1rem;
+  }
+  
+  .contact-info-item p {
+    font-size: 1rem;
+  }
+  
+  .contact-form {
+    padding: var(--spacing-lg);
+  }
+
+  .contact-form .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .checkbox-group {
+    grid-template-columns: 1fr;
+  }
+
+  /* Checkbox labels: smaller text, top-aligned so the checkbox sits
+     next to the first line of text rather than floating in the middle
+     of wrapped text (caused by the global min-height: 44px on inputs).
+     Use .contact-form .checkbox-label to beat the .contact-form label
+     rule in components.css which wins on specificity. */
+  .contact-form .checkbox-label {
+    font-size: 0.82rem;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .contact-form .checkbox-label input[type="checkbox"] {
+    margin-top: 3px;
+    flex-shrink: 0;
+  }
+
+  /* About page mobile */
+  .about-content {
+    grid-template-columns: 1fr;
+  }
+  
+  .trainer-image-container {
+    position: static;
+    max-width: 400px;
+    margin: 0 auto var(--spacing-xl);
+  }
+  
+  /* Experience grid - 2x2 on mobile */
+  .experience-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+  }
+  
+  .experience-card {
+    padding: var(--spacing-md) var(--spacing-sm);
+  }
+  
+  .experience-card h3 {
+    font-size: 1.5rem;
+  }
+  
+  .experience-card p {
+    font-size: 0.85rem;
+  }
+  
+  /* Certifications - single column on mobile */
+  .certifications-list {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+  }
+  
+  .certification-item {
+    padding: var(--spacing-lg) var(--spacing-md);
+  }
+  
+  .certification-item h3 {
+    font-size: 1.4rem;
+  }
+  
+  .certification-item p {
+    font-size: 0.95rem;
+  }
+  
+  /* Contact hero info - 2x2 on mobile */
+  .contact-hero-info {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+  }
+  
+  .contact-hero-item {
+    padding: var(--spacing-md) var(--spacing-sm);
+  }
+  
+  .contact-hero-item h3 {
+    font-size: 0.85rem;
+  }
+  
+  .contact-hero-item p {
+    font-size: 0.9rem;
+  }
+  
+  /* Quick links mobile */
+  .quick-links-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .quick-link-card {
+    aspect-ratio: auto;
+    padding: 2rem 1.5rem;
+    min-height: auto;
+  }
+  
+  .quick-link-card h3 {
+    font-size: 1.6rem;
+  }
+  
+  .quick-link-card p {
+    font-size: 0.95rem;
+  }
+  
+  /* Gallery mobile */
+  .gallery-grid {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1rem;
+  }
+  
+  /* FAQ mobile */
+  .faq-item {
+    padding: 1.5rem;
+    width: 95vw;
+  }
+  
+  .faq-item h3 {
+    font-size: 1.4rem !important;
+  }
+  
+  .faq-item p {
+    font-size: 1rem !important;
+  }
+  
+  /* Policies mobile */
+  .policy-item {
+    padding: 1.5rem;
+    width: 90vw;
+  }
+  
+  .policy-item h3 {
+    font-size: 1.5rem !important;
+  }
+  
+  .policy-item h4 {
+    font-size: 1.1rem !important;
+  }
+  
+  .policy-item p {
+    font-size: 1rem !important;
+  }
+  
+  /* Service detail pages mobile */
+  .service-detail {
+    width: 90vw;
+  }
+  
+  .service-description h2,
+  .service-benefits h3,
+  .service-includes h3,
+  .service-pricing h3 {
+    font-size: 1.8rem;
+  }
+  
+  .service-description p,
+  .benefits-list li,
+  .includes-list li {
+    font-size: 1rem;
+  }
+  
+  .price {
+    font-size: 2.5rem;
+  }
+  
+  .price-details {
+    font-size: 0.95rem;
+  }
+  
+  /* Buttons mobile */
+  .btn {
+    padding: 0.875rem 1.75rem;
+    font-size: 0.85rem;
+  }
+  
+  /* Specializations grid mobile */
+  .specializations-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+    padding: 0 var(--spacing-sm);
+  }
+  
+  .specialization-item {
+    padding: var(--spacing-lg);
+  }
+  
+  .specialization-item h3 {
+    font-size: 1.3rem;
+  }
+  
+  .specialization-item p {
+    font-size: 0.95rem;
+  }
+  
+  /* Philosophy content mobile */
+  .philosophy-content {
+    padding: 0 var(--spacing-sm);
+  }
+  
+  .philosophy-content h3 {
+    font-size: 1.5rem;
+  }
+  
+  .philosophy-content p,
+  .philosophy-list li {
+    font-size: 0.95rem;
+  }
+  
+  /* CTA section mobile */
+  .cta-section h2 {
+    font-size: 1.8rem;
+  }
+  
+  .cta-section p {
+    font-size: 0.95rem;
+  }
+}
+
+/* ===================================
+   Small Mobile (480px and below)
+   =================================== */
+@media (max-width: 480px) {
+  /* Typography scaling for small mobile */
+  :root {
+    --font-size-base: 16px;
+    --container-padding: 0.75rem;
+  }
+  
+  h1 {
+    font-size: 2rem;
+  }
+  
+  h2 {
+    font-size: 1.75rem;
+  }
+  
+  h3 {
+    font-size: 1.4rem;
+  }
+  
+  h4 {
+    font-size: 1.15rem;
+  }
+  
+  h5 {
+    font-size: 1rem;
+  }
+  
+  h6 {
+    font-size: 0.9rem;
+  }
+  
+  /* Logo responsive adjustments for very small screens */
+  .logo {
+    height: clamp(104px, 23.4vw, 156px);
+    max-width: 58.5vw;
+  }
+  
+  .nav-container {
+    padding: 0.5rem 0.25rem 0.5rem;
+    min-height: 60px;
+  }
+  
+  .hamburger {
+    padding: 0.5rem;
+  }
+  
+  /* Navigation items smaller */
+  .nav-item a {
+    font-size: 1.5rem;
+    padding: var(--spacing-sm);
+  }
+  
+  .dropdown-menu li a {
+    font-size: 1.1rem;
+  }
+  
+  .hero h1 {
+    font-size: 1.75rem;
+  }
+  
+  .hero-content {
+    padding: var(--spacing-md) var(--spacing-xs);
+  }
+  
+  .hero-subheadline {
+    font-size: 0.9rem;
+  }
+  
+  .hero-signature {
+    font-size: 1.5rem;
+  }
+  
+  .page-hero h1 {
+    font-size: 2rem;
+  }
+  
+  .page-hero .hero-subheadline {
+    font-size: 0.9rem;
+  }
+
+  section h2 {
+    font-size: 2rem;
+  }
+  
+  .section-intro {
+    font-size: 0.9rem;
+  }
+  
+  /* Service cards smaller */
+  .service-card {
+    padding: var(--spacing-lg) var(--spacing-sm);
+  }
+  
+  .service-card h3 {
+    font-size: 1.2rem;
+  }
+  
+  .service-card p {
+    font-size: 0.9rem;
+  }
+  
+  .service-icon {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .service-icon svg {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .service-icon-img {
+    width: 60px !important;
+    height: 60px !important;
+  }
+  
+  /* Smaller buttons on mobile */
+  .btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.8rem;
+  }
+  
+  /* Contact info grid - stack on very small screens */
+  .contact-info-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .contact-info-item h3 {
+    font-size: 1rem;
+  }
+  
+  .contact-info-item p {
+    font-size: 0.9rem;
+  }
+  
+  /* Experience cards smaller */
+  .experience-card h3 {
+    font-size: 1.3rem;
+  }
+  
+  .experience-card p {
+    font-size: 0.8rem;
+  }
+  
+  /* Contact hero smaller */
+  .contact-hero-item h3 {
+    font-size: 0.75rem;
+  }
+  
+  .contact-hero-item p {
+    font-size: 0.85rem;
+  }
+  
+  /* Quick links smaller */
+  .quick-link-card {
+    padding: 2rem 1.5rem;
+  }
+  
+  .quick-link-icon {
+    width: 70px;
+    height: 70px;
+    margin-bottom: 1.25rem;
+  }
+  
+  .quick-link-icon svg {
+    width: 35px;
+    height: 35px;
+  }
+  
+  .quick-link-card h3 {
+    font-size: 1.5rem;
+  }
+  
+  .quick-link-card p {
+    font-size: 0.9rem;
+  }
+  
+  /* Gallery smaller */
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  /* FAQ smaller */
+  .faq-item {
+    padding: 1.25rem;
+  }
+  
+  .faq-item h3 {
+    font-size: 1.2rem !important;
+  }
+  
+  .faq-item p {
+    font-size: 0.9rem !important;
+  }
+  
+  /* Policies smaller */
+  .policy-item {
+    padding: 1.25rem;
+  }
+  
+  .policy-item h3 {
+    font-size: 1.3rem !important;
+  }
+  
+  .policy-item h4 {
+    font-size: 1rem !important;
+  }
+  
+  .policy-item p {
+    font-size: 0.9rem !important;
+  }
+  
+  /* Service detail smaller */
+  .service-description h2,
+  .service-benefits h3,
+  .service-includes h3,
+  .service-pricing h3 {
+    font-size: 1.5rem;
+  }
+  
+  .service-description p,
+  .benefits-list li,
+  .includes-list li {
+    font-size: 0.9rem;
+  }
+  
+  .price {
+    font-size: 2rem;
+  }
+  
+  .price-details {
+    font-size: 0.85rem;
+  }
+  
+  /* Footer smaller */
+  .footer-section h3 {
+    font-size: 1.2rem;
+  }
+  
+  .contact-item,
+  .footer-links a {
+    font-size: 0.85rem;
+  }
+  
+  .footer-bottom p {
+    font-size: 0.85rem;
+  }
+  
+  /* Specializations smaller */
+  .specialization-item {
+    padding: var(--spacing-md);
+  }
+  
+  .specialization-item h3 {
+    font-size: 1.2rem;
+  }
+  
+  .specialization-item p {
+    font-size: 0.85rem;
+  }
+  
+  /* Philosophy smaller */
+  .philosophy-content h3 {
+    font-size: 1.3rem;
+  }
+  
+  .philosophy-content p,
+  .philosophy-list li {
+    font-size: 0.85rem;
+  }
+  
+  /* CTA smaller */
+  .cta-section h2 {
+    font-size: 1.5rem;
+  }
+  
+  .cta-section p {
+    font-size: 0.85rem;
+  }
+  
+  /* Testimonials smaller */
+  .testimonial-card {
+    padding: var(--spacing-lg);
+  }
+  
+  .testimonial-text {
+    font-size: 0.85rem;
+  }
+  
+  .client-name {
+    font-size: 0.75rem;
+  }
+  
+  .client-photo {
+    width: 60px;
+    height: 60px;
+  }
+  
+  /* Resource grid - single column on very small screens */
+  .resource-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  /* Carousel smaller */
+  .carousel-slide {
+    height: 300px;
+  }
+  
+  .carousel-slide-img {
+    height: 300px;
+  }
+}
+
+/* ===================================
+   Extra Small Mobile (360px and below)
+   =================================== */
+@media (max-width: 360px) {
+  .logo {
+    height: clamp(91px, 20.8vw, 130px);
+    max-width: 52vw;
+  }
+  
+  .nav-container {
+    padding: 0.4rem 0.2rem 0.4rem;
+    min-height: 55px;
+  }
+  
+  .hamburger {
+    padding: 0.4rem;
+    min-width: 40px;
+    min-height: 40px;
+  }
+  
+  .hamburger-line {
+    width: 20px;
+  }
+}
+
+/* ===================================
+   Print Styles
+   =================================== */
+@media print {
+  .main-nav,
+  .hamburger,
+  .main-footer,
+  .btn {
+    display: none;
+  }
+  
+  body {
+    color: #000;
+    background: #fff;
+  }
+  
+  a {
+    text-decoration: underline;
+  }
+}
+
+/* ===================================
+   Reduced Motion
+   =================================== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ===================================
+   Contact Page Responsive Styles
+   =================================== */
+@media (max-width: 768px) {
+  .contact-info-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .contact-form {
+    padding: var(--spacing-lg);
+  }
+
+  .contact-form .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .checkbox-group {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 1024px) {
+  .about-content {
+    grid-template-columns: 1fr;
+  }
+  
+  .trainer-image-container {
+    position: static;
+    max-width: 400px;
+    margin: 0 auto var(--spacing-xl);
+  }
+  
+  /* Experience grid - 2x2 on tablet */
+  .experience-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  /* Family section - 2 columns on tablet, then wrap */
+  .certifications-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  /* Contact hero info - 2x2 on tablet */
+  .contact-hero-info {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile styles for new grids */
+@media (max-width: 768px) {
+  /* Experience grid - 2x2 on mobile */
+  .experience-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+  }
+  
+  .experience-card {
+    padding: var(--spacing-lg) var(--spacing-sm);
+  }
+  
+  .experience-card h3 {
+    font-size: 2rem;
+  }
+  
+  .experience-card p {
+    font-size: 0.9rem;
+  }
+  
+  /* Family section - single column on mobile */
+  .certifications-list {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+  }
+  
+  /* Contact hero info - 2x2 on mobile */
+  .contact-hero-info {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+  }
+  
+  .contact-hero-item {
+    padding: var(--spacing-md) var(--spacing-sm);
+  }
+  
+  .contact-hero-item h3 {
+    font-size: 0.85rem;
+  }
+  
+  .contact-hero-item p {
+    font-size: 0.9rem;
+  }
+}
+
+/* Very small mobile adjustments */
+@media (max-width: 480px) {
+  .experience-card h3 {
+    font-size: 1.75rem;
+  }
+  
+  .experience-card p {
+    font-size: 0.85rem;
+  }
+  
+  .contact-hero-item h3 {
+    font-size: 0.75rem;
+  }
+  
+  .contact-hero-item p {
+    font-size: 0.85rem;
+  }
+}
+
+/* ===================================
+   Quick Links Responsive Styles
+   =================================== */
+@media (max-width: 768px) {
+  .quick-links-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .quick-link-card {
+    aspect-ratio: auto;
+    padding: 2.5rem 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .quick-link-card {
+    padding: 2rem 1.5rem;
+  }
+  
+  .quick-link-icon {
+    width: 70px;
+    height: 70px;
+    margin-bottom: 1.25rem;
+  }
+  
+  .quick-link-icon svg {
+    width: 35px;
+    height: 35px;
+  }
+  
+  .quick-link-card h3 {
+    font-size: 1.5rem;
+  }
+  
+  .quick-link-card p {
+    font-size: 0.95rem;
+  }
+}
+
+/* ===================================
+   Gallery Responsive Styles
+   =================================== */
+@media (max-width: 768px) {
+  .gallery-grid {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===================================
+   FAQ Responsive Styles
+   =================================== */
+@media (max-width: 768px) {
+  .faq-item {
+    padding: 1.5rem;
+  }
+  
+  .faq-item h3 {
+    font-size: 1.25rem;
+  }
+  
+  .faq-item p {
+    font-size: 1rem;
+  }
+}
+
+/* ===================================
+   Policies Responsive Styles
+   =================================== */
+@media (max-width: 768px) {
+  .policy-item {
+    padding: 1.5rem;
+  }
+  
+  .policy-item h3 {
+    font-size: 1.5rem;
+  }
+  
+  .policy-item h4 {
+    font-size: 1.1rem;
+  }
+  
+  .policy-item p {
+    font-size: 1rem;
+  }
+}
+
+
+/* ===================================
+   Animation Responsive Adjustments
+   =================================== */
+
+@media (max-width: 768px) {
+  /* Carousel dots: constrain to viewport and shrink the dots themselves.
+     The touch-target min-size rule inflates the button; override it here. */
+  .carousel-dots {
+    gap: 0.45rem;
+    padding: 0 var(--spacing-md);
+    flex-wrap: wrap;
+    box-sizing: border-box;
+    max-width: 100%;
+    overflow: hidden;
+  }
+
+  .carousel-dot {
+    width: 9px;
+    height: 9px;
+    min-width: 9px;
+    min-height: 9px;
+    flex-shrink: 0;
+  }
+
+  /* Gallery intro responsive sizing */
+  .gallery-intro {
+    font-size: 1.25rem;
+    padding: 0 var(--spacing-sm);
+  }
+
+  /* Reduce animation complexity on mobile */
+  .service-card:hover,
+  .testimonial-card:hover,
+  .resource-card:hover {
+    transform: translateY(-4px) scale(1);
+  }
+  
+  /* Simplify parallax on mobile */
+  [data-parallax] {
+    transform: none !important;
+  }
+  
+  /* Reduce tilt effect on mobile */
+  .hover-tilt:hover {
+    transform: scale(1.02);
+  }
+  
+  /* Simplify button effects */
+  .btn:hover::before,
+  .btn:hover::after {
+    display: none;
+  }
+  
+  /* Scroll to top button positioning */
+  .scroll-to-top {
+    bottom: 1rem;
+    right: 1rem;
+    width: 50px;
+    height: 50px;
+  }
+  
+  /* Reduce animation delays on mobile */
+  .stagger-1,
+  .stagger-2,
+  .stagger-3,
+  .stagger-4,
+  .stagger-5,
+  .stagger-6 {
+    animation-delay: 0.1s !important;
+  }
+  
+  /* Simplify card hover effects */
+  .quick-link-card:hover {
+    transform: translateY(-4px);
+  }
+  
+  /* Reduce shadow complexity */
+  .service-card:hover,
+  .testimonial-card:hover,
+  .resource-card:hover {
+    box-shadow: var(--shadow-md);
+  }
+}
+
+@media (max-width: 480px) {
+  /* Further simplify on small screens */
+  .hero::after,
+  .page-hero::after {
+    animation: none;
+  }
+  
+  /* Disable cursor trail on mobile */
+  .cursor-trail {
+    display: none;
+  }
+  
+  /* Simplify navigation animations */
+  .nav-item a::before {
+    display: none;
+  }
+  
+  /* Reduce footer animation complexity */
+  .footer-section {
+    animation-delay: 0s !important;
+  }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+  /* Disable hover-only effects on touch devices */
+  .hover-tilt:hover {
+    transform: none;
+  }
+  
+  /* Use tap feedback instead */
+  .service-card:active,
+  .testimonial-card:active,
+  .resource-card:active {
+    transform: scale(0.98);
+    transition: transform 0.1s ease;
+  }
+  
+  /* Simplify button interactions */
+  .btn:hover {
+    transform: none;
+  }
+  
+  .btn:active {
+    transform: scale(0.95);
+  }
+}
+
+/* High performance mode for older devices */
+@media (prefers-reduced-motion: reduce) {
+  /* Disable all animations */
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  
+  /* Keep essential transitions */
+  .btn,
+  a,
+  input,
+  textarea {
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+}
+
+/* Print styles for animations */
+@media print {
+  /* Disable all animations for print */
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+  
+  /* Hide interactive elements */
+  .scroll-to-top,
+  .scroll-progress,
+  .cursor-trail {
+    display: none !important;
+  }
+  
+  /* Reset transforms */
+  .service-card,
+  .testimonial-card,
+  .resource-card {
+    transform: none !important;
+  }
+}
+
+/* Landscape mobile adjustments */
+@media (max-width: 896px) and (orientation: landscape) {
+  /* Reduce hero height */
+  .hero,
+  .page-hero {
+    min-height: 300px;
+  }
+  
+  /* Adjust scroll-to-top position */
+  .scroll-to-top {
+    bottom: 0.5rem;
+    right: 0.5rem;
+  }
+}
+
+/* Large screen enhancements */
+@media (min-width: 1400px) {
+  /* Enhance animations on large screens */
+  .service-card:hover,
+  .testimonial-card:hover,
+  .resource-card:hover {
+    transform: translateY(-10px) scale(1.02);
+  }
+  
+  /* Increase parallax effect */
+  [data-parallax] {
+    transform: translateY(calc(var(--parallax-offset, 0) * 1.5));
+  }
+}
+
+/* Animation performance optimizations */
+@supports (backdrop-filter: blur(10px)) {
+  .main-nav {
+    backdrop-filter: blur(10px);
+  }
+  
+  .dropdown-menu {
+    backdrop-filter: blur(10px);
+  }
+}
+
+/* GPU acceleration hints */
+.service-card,
+.testimonial-card,
+.resource-card,
+.experience-card,
+.btn,
+.quick-link-card {
+  will-change: transform;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+
+/* Remove will-change after animation */
+.service-card:not(:hover),
+.testimonial-card:not(:hover),
+.resource-card:not(:hover) {
+  will-change: auto;
+}
+
+/* ===================================================================
+   MOBILE POLISH PASS
+   Consolidated overrides for readability & layout on narrow screens.
+   Placed last so they win over the earlier blocks at equal specificity.
+   Desktop ( >768px ) is intentionally left untouched here.
+   =================================================================== */
+
+/* ---- Tablet / large phone (<= 768px) ------------------------------ */
+@media (max-width: 768px) {
+  /* Body & supporting copy was rendering far too small across the site.
+     Bring paragraph-level text up to a comfortable mobile reading size
+     (~18–21px at the 18px base) while keeping the size hierarchy. */
+  .hero-subheadline {
+    font-size: 1.15rem;
+    line-height: 1.7;
+  }
+
+  .page-hero .hero-subheadline {
+    font-size: 1.1rem;
+  }
+
+  .section-intro {
+    font-size: 1.1rem;
+  }
+
+  .service-card p {
+    font-size: 1.1rem;
+  }
+
+  .testimonial-text {
+    font-size: 1.1rem;
+    line-height: 1.7;
+  }
+
+  .client-name {
+    font-size: 0.9rem;
+  }
+
+  .contact-item,
+  .footer-links a {
+    font-size: 1.05rem;
+  }
+
+  .footer-bottom p {
+    font-size: 1rem;
+  }
+
+  .contact-info-item p {
+    font-size: 1.05rem;
+  }
+
+  .certification-item p {
+    font-size: 1.05rem;
+  }
+
+  .experience-card p {
+    font-size: 0.95rem;
+  }
+
+  .contact-hero-item p {
+    font-size: 1rem;
+  }
+
+  .quick-link-card p {
+    font-size: 1.05rem;
+  }
+
+  .specialization-item p {
+    font-size: 1.05rem;
+  }
+
+  .philosophy-content p,
+  .philosophy-list li {
+    font-size: 1.05rem;
+  }
+
+  .cta-section p {
+    font-size: 1.05rem;
+  }
+
+  .service-description p,
+  .benefits-list li,
+  .includes-list li {
+    font-size: 1.1rem;
+  }
+
+  .price-details {
+    font-size: 1.05rem;
+  }
+
+  .faq-item p {
+    font-size: 1.1rem !important;
+  }
+
+  .policy-item p {
+    font-size: 1.1rem !important;
+  }
+
+  .trainer-bio p {
+    font-size: 1.05rem;
+  }
+
+  /* "Send Me a Message" and other in-content section headings render
+     oversized on phones because they keep their large desktop size.
+     Bring them down so they read as headings, not banners. */
+  .contact-form-wrapper h2 {
+    font-size: 1.9rem;
+  }
+
+  .contact-form-wrapper > p {
+    font-size: 1.1rem;
+  }
+
+  /* Generic section headings were as large as the hero titles, flattening
+     the hierarchy. Pull them back so h1 > h2 reads correctly. */
+  section h2 {
+    font-size: 2.1rem;
+  }
+
+  .trainer-bio h2 {
+    font-size: 2rem;
+  }
+
+  /* ---- Mobile navigation menu --------------------------------------
+     Sub-items now share the parent items' script font (just smaller),
+     and spacing is evened out so the Services item no longer towers
+     over the others. */
+  .has-dropdown.active > a {
+    padding-bottom: var(--spacing-xs);
+  }
+
+  .dropdown-menu {
+    padding-bottom: var(--spacing-xs);
+  }
+
+  .dropdown-menu li a {
+    font-family: 'Great Vibes', cursive;
+    font-size: 1.5rem;
+    color: var(--color-text-muted);
+    padding: 0.35rem 1rem 0.35rem 2.25rem;
+    justify-content: flex-start;
+    text-align: left;
+    letter-spacing: 0.02em;
+    line-height: 1.4;
+  }
+
+  .dropdown-menu li a:hover,
+  .dropdown-menu li a:focus {
+    color: var(--color-primary);
+    background-color: transparent;
+  }
+
+  /* Gallery reads as a slow single column otherwise – use two columns
+     so more of the square tiles are visible per scroll. */
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+  }
+
+  /* Keep the service-page heroes a consistent, generous height so the
+     newly re-centred images have room to show their subject. */
+  .page-hero {
+    min-height: 360px;
+  }
+}
+
+/* ---- Small phones (<= 480px) -------------------------------------- */
+@media (max-width: 480px) {
+  .hero-subheadline {
+    font-size: 1.05rem;
+  }
+
+  .page-hero .hero-subheadline {
+    font-size: 1rem;
+  }
+
+  .section-intro {
+    font-size: 1rem;
+  }
+
+  .service-card p {
+    font-size: 1.02rem;
+  }
+
+  .testimonial-text {
+    font-size: 1.02rem;
+  }
+
+  .client-name {
+    font-size: 0.85rem;
+  }
+
+  .contact-item,
+  .footer-links a,
+  .footer-bottom p {
+    font-size: 0.95rem;
+  }
+
+  .contact-info-item p {
+    font-size: 1rem;
+  }
+
+  .experience-card p {
+    font-size: 0.95rem;
+  }
+
+  .contact-hero-item p {
+    font-size: 0.95rem;
+  }
+
+  .quick-link-card p {
+    font-size: 1rem;
+  }
+
+  .specialization-item p,
+  .philosophy-content p,
+  .philosophy-list li,
+  .cta-section p {
+    font-size: 0.95rem;
+  }
+
+  .service-description p,
+  .benefits-list li,
+  .includes-list li {
+    font-size: 1rem;
+  }
+
+  .price-details {
+    font-size: 0.95rem;
+  }
+
+  .faq-item p,
+  .policy-item p {
+    font-size: 1rem !important;
+  }
+
+  .contact-form-wrapper h2 {
+    font-size: 1.65rem;
+  }
+
+  .contact-form-wrapper > p {
+    font-size: 1.02rem;
+  }
+
+  section h2 {
+    font-size: 1.85rem;
+  }
+
+  /* Two-up gallery stays on the smallest phones, just tighter. */
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.6rem;
+  }
+
+  .dropdown-menu li a {
+    font-size: 1.35rem;
+    padding-left: 2rem;
+  }
+
+  .page-hero {
+    min-height: 320px;
+  }
+
+  .gallery-intro {
+    font-size: 1.1rem;
+  }
+
+  .carousel-dots {
+    gap: 0.35rem;
+    padding: 0 var(--spacing-sm);
+  }
+
+  .carousel-dot {
+    width: 8px;
+    height: 8px;
+    min-width: 8px;
+    min-height: 8px;
+  }
+}

@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+
+# Package manager locks (keep package.json, ignore lock if preferred)
+# package-lock.json  # uncomment if you don't want to track this
+
+# Build / generated files
+*.min.css
+*.min.js
+dist/
+build/
+
+# Test coverage & reports
+coverage/
+.nyc_output/
+test-results/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE configs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Temp / cache
+.cache/
+.temp/
+tmp/
+
+# Test/debug HTML pages (not part of production site)
+dropdown-test.html
+image-test.html
+test-animations.html
+animation-showcase.html

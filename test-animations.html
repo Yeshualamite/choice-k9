@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation Test</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/icons-enhanced.css">
+    
+    <style>
+        body {
+            padding: 2rem;
+        }
+        .test-section {
+            min-height: 100vh;
+            padding: 4rem 2rem;
+            border-bottom: 2px solid #ddd;
+        }
+        .test-box {
+            background: #f5f1e8;
+            padding: 2rem;
+            margin: 2rem 0;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Animation Test Page</h1>
+    <p>Open browser console to see initialization message</p>
+    
+    <div class="test-section">
+        <h2>Test 1: Scroll Animations</h2>
+        <p>Scroll down to see these boxes animate in:</p>
+        
+        <div class="test-box animate-on-scroll fade-in-up">
+            <h3>Fade In Up</h3>
+            <p>This should fade in from bottom when scrolled into view</p>
+        </div>
+        
+        <div class="test-box animate-on-scroll fade-in-left stagger-1">
+            <h3>Fade In Left (Stagger 1)</h3>
+            <p>This should fade in from left with a delay</p>
+        </div>
+        
+        <div class="test-box animate-on-scroll scale-in stagger-2">
+            <h3>Scale In (Stagger 2)</h3>
+            <p>This should scale in with a longer delay</p>
+        </div>
+    </div>
+    
+    <div class="test-section">
+        <h2>Test 2: Link Underlines</h2>
+        <p>Hover over these links to see underline animation:</p>
+        
+        <p><a href="#">This is a regular link with underline animation</a></p>
+        <p><a href="#">Another link to test</a></p>
+        <p><a href="#">Third link for good measure</a></p>
+        
+        <h3>Navigation Style Links:</h3>
+        <nav style="display: flex; gap: 2rem; padding: 1rem; background: #faf8f5;">
+            <div class="nav-item"><a href="#">Home</a></div>
+            <div class="nav-item active"><a href="#">About</a></div>
+            <div class="nav-item"><a href="#">Services</a></div>
+        </nav>
+    </div>
+    
+    <div class="test-section">
+        <h2>Test 3: Button Effects</h2>
+        <button class="btn btn-primary">Primary Button (Hover Me)</button>
+        <button class="btn btn-secondary">Secondary Button (Hover Me)</button>
+    </div>
+    
+    <div class="test-section">
+        <h2>Test 4: Card Hover</h2>
+        <div class="service-card" style="max-width: 300px;">
+            <img src="assets/dogs/stock/IMG_20251130_010049_607.jpg" alt="Test" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+            <h3>Service Card</h3>
+            <p>Hover over this card to see lift effect</p>
+        </div>
+    </div>
+    
+    <script src="js/animations.js"></script>
+    
+    <script>
+        // Additional debug info
+        window.addEventListener('load', function() {
+            console.log('Page loaded');
+            console.log('Animated elements found:', document.querySelectorAll('.animate-on-scroll').length);
+            console.log('ChoiceK9Animations available:', typeof window.ChoiceK9Animations);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Choice K9 Academy for professional dog training services. Fill out our contact form or reach us by phone or email.">
+    <meta name="keywords" content="contact dog trainer, dog training inquiry, schedule consultation">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Contact - Choice K9 Academy">
+    <meta property="og:description" content="Get in touch with Choice K9 Academy for professional dog training services.">
+    <meta property="og:image" content="images/hero/og-image.jpg">
+    <meta property="og:url" content="https://www.choicek9academy.com/contact.html">
+    <meta property="og:type" content="website">
+    
+    <link rel="canonical" href="https://www.choicek9academy.com/contact.html">
+    
+    <title>Contact - Choice K9 Academy</title>
+    
+    <!-- Google Fonts - Modern Boho Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/icons-enhanced.css">
+</head>
+<body class="page-contact">
+    <!-- Navigation -->
+    <div data-header></div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Page Hero -->
+        <section class="page-hero">
+            <div class="container">
+                <h1>Contact</h1>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-content">
+                    <!-- Contact Information Summary -->
+                    <div class="contact-info-summary">
+                        <div class="contact-info-grid">
+                            <div class="contact-info-item">
+                                <h3>Phone</h3>
+                                <p><a href="tel:+13602393413">360-239-3413</a></p>
+                            </div>
+                            <div class="contact-info-item">
+                                <h3>Email</h3>
+                                <p><a href="mailto:training@choicek9.com">training@choicek9.com</a></p>
+                            </div>
+                            <div class="contact-info-item">
+                                <h3>Hours</h3>
+                                <p>Flexible appointments, scheduled around mutual availability</p>
+                            </div>
+                            <div class="contact-info-item">
+                                <h3>Service Region</h3>
+                                <p>Thurston County, WA Olympia | Tumwater | Lacey</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrapper">
+                        <h2>Send Me a Message</h2>
+                        <p>Please fill out the form below and I'll get back to you as soon as possible.</p>
+                        
+                        <!-- Success/Error Message Display Area -->
+                        <div id="form-message" class="form-message" role="alert" aria-live="polite"></div>
+                        
+                        <form id="contact-form" class="contact-form" method="POST" action="https://api.web3forms.com/submit">
+                            <!-- Access Key -->
+                            <input type="hidden" name="access_key" value="98829059-fd09-4c07-9be9-a9ce285013a0" aria-hidden="true" tabindex="-1">
+
+                            <!-- Name Row -->
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstname">First Name <span class="required" aria-label="required">*</span></label>
+                                    <input
+                                        type="text"
+                                        id="firstname"
+                                        name="firstname"
+                                        required
+                                        aria-required="true"
+                                        placeholder="Enter your first name">
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastname">Last Name <span class="required" aria-label="required">*</span></label>
+                                    <input
+                                        type="text"
+                                        id="lastname"
+                                        name="lastname"
+                                        required
+                                        aria-required="true"
+                                        placeholder="Enter your last name">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email <span class="required" aria-label="required">*</span></label>
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    required
+                                    aria-required="true"
+                                    placeholder="Enter your email address"
+                                    pattern="^[^\s@]+@[^\s@]+\.[^\s@]+$">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number <span class="required" aria-label="required">*</span></label>
+                                <input
+                                    type="tel"
+                                    id="phone"
+                                    name="phone"
+                                    required
+                                    aria-required="true"
+                                    placeholder="Enter your phone number"
+                                    pattern="^(\d{3}-?\d{3}-?\d{4})$"
+                                    title="Please enter a valid 10-digit phone number (digits and dashes only)">
+                            </div>
+
+                            <!-- Service Interests -->
+                            <fieldset class="contact-fieldset">
+                                <legend>What Services Are You Interested In?</legend>
+                                <div class="checkbox-group">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="service_interests" value="Pre-adoption Consultation">
+                                        Pre-adoption Consultation
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="service_interests" value="Virtual Lessons">
+                                        Virtual Lessons
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="service_interests" value="Private Lessons">
+                                        Private Lessons
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" name="service_interests" value="Day Training">
+                                        Day Training
+                                    </label>
+                                </div>
+                                <div class="form-group">
+                                    <label for="other_service">Other</label>
+                                    <textarea
+                                        id="other_service"
+                                        name="other_service"
+                                        placeholder="Other dog training services you might be interested in..."></textarea>
+                                </div>
+                            </fieldset>
+
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea
+                                    id="message"
+                                    name="message"
+                                    placeholder="Anything else you'd like me to know?"></textarea>
+                            </div>
+
+                            <!-- Honeypot Spam Protection -->
+                            <input type="checkbox" name="botcheck" style="display: none;" aria-hidden="true" tabindex="-1">
+
+                            <button type="submit" class="btn btn-primary" id="submitBtn">Submit Form</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p class="contact-info">
+                    <span class="contact-item">Phone: <a href="tel:+13602393413">360-239-3413</a></span>
+                    <span class="contact-item">Email: <a href="mailto:training@choicek9.com">training@choicek9.com</a></span>
+                </p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/17daYNnjc5/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <img src="assets/icons/facebook.svg" alt="Facebook icon">
+                    </a>
+                    <a href="https://www.instagram.com/choicek9academy" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <img src="assets/icons/instagram.svg" alt="Instagram icon">
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Choice K9 Academy. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Form Confirmation Popup -->
+    <div id="form-popup" class="form-popup" role="dialog" aria-modal="true" aria-labelledby="popup-title" aria-hidden="true">
+        <div class="form-popup-backdrop"></div>
+        <div class="form-popup-card">
+            <div class="form-popup-icon" id="popup-icon"></div>
+            <h2 class="form-popup-title" id="popup-title"></h2>
+            <p class="form-popup-message" id="popup-message"></p>
+            <button class="btn btn-primary form-popup-close" id="popup-close">Got it</button>
+        </div>
+    </div>
+
+    <script src="js/header.js?v=ck9b"></script>
+    <script src="js/navigation.min.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/form-validation.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "name": "dog-training-website",
+  "version": "1.0.0",
+  "description": "Professional dog training business website",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "gallery": "node scripts/generate-gallery-list.js",
+    "carousel": "node scripts/generate-carousel-json.js",
+    "deploy": "bash scripts/deploy.sh"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "canvas": "^2.11.2",
+    "fast-check": "^3.15.0",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "jsdom": "^23.0.0"
+  }
+}
