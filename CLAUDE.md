@@ -5,10 +5,10 @@ Git remote: https://github.com/Yeshualamite/choice-k9 (branch `main`).
 
 ## Publishing to the live site
 
-Publish only when Yeshu asks (not after every change). From this folder run:
+Publish right after every change; no need to ask Yeshu first. From this folder run:
 
 ```
-npx wrangler pages deploy .
+npx wrangler pages deploy . --project-name choicek9 --branch main
 ```
 
 `.assetsignore` keeps dev files (node_modules, tests, configs, etc.) out of the deploy.
