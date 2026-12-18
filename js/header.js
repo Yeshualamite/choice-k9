@@ -47,7 +47,7 @@ const navigationData = {
             id: 'about',
             label: 'About',
             link: 'about.html',
-            pages: ['about.html']
+            pages: ['about.html', 'gallery.html', 'faq.html', 'policies.html']
         },
         {
             id: 'contact',
