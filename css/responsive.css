@@ -2618,3 +2618,73 @@ main li,
   aspect-ratio: auto !important;
   padding: clamp(1.5rem, 2.5vw, 2.25rem) 1.5rem !important;
 }
+
+/* Service cards: titles share one row height, so every paragraph starts
+   at the same line even when one title wraps to two lines. */
+@supports (grid-template-rows: subgrid) {
+  .service-cards .service-card {
+    display: grid !important;
+    grid-row: span 3;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+    align-content: start;
+    justify-items: center;
+  }
+
+  .service-cards .service-card h3 {
+    align-self: center;
+  }
+
+  .service-cards .service-card p {
+    align-self: start;
+  }
+}
+
+/* Reserve box: side by side only when the box itself has room (container
+   query), otherwise the contact card sits under the text. Contact card text
+   wraps naturally; the button and email stay on one line. */
+.service-content {
+  container-type: inline-size;
+  container-name: svc;
+}
+
+.scent-reserve {
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+
+.scent-reserve-contact {
+  min-width: 0;
+  max-width: 460px;
+  width: 100%;
+  justify-self: center;
+}
+
+@container svc (min-width: 50rem) {
+  .scent-reserve {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) !important;
+  }
+
+  .scent-reserve-contact {
+    max-width: none;
+  }
+}
+
+.scent-reserve .scent-reserve-name {
+  white-space: normal !important;
+  overflow-wrap: normal;
+  line-height: 1.25;
+  margin-bottom: 0.5rem !important;
+}
+
+.scent-reserve-links a {
+  overflow-wrap: normal !important;
+  word-break: keep-all;
+  font-size: 0.95rem;
+}
+
+.scent-reserve-contact .btn {
+  white-space: nowrap;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  max-width: 100%;
+}

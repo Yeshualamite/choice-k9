@@ -3026,9 +3026,9 @@ body.page-consultation .page-hero p {
 /* Scent & Canine Behavior page */
 body.page-scent-behavior .page-hero {
   background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
-    url('../assets/hero/services.jpg');
+    url('../assets/chewy-4aVJCl7Keg8-unsplash.jpg');
   background-size: cover;
-  background-position: 60% 45%;
+  background-position: 55% 80%;
 }
 
 body.page-scent-behavior .page-hero .new-class-pill {
