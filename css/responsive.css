@@ -1851,3 +1851,187 @@
     min-height: 8px;
   }
 }
+
+/* ===================================
+   Fluid sizing & alignment fixes (Dec 2026)
+   Keeps nav, headings and hero text on-screen and scaling smoothly
+   between breakpoints and at any browser zoom level.
+   =================================== */
+
+/* Desktop nav: logo, links and spacing scale smoothly with the window
+   so the menu never runs off the right edge at any width or zoom. */
+@media (min-width: 769px) {
+  .logo {
+    height: clamp(150px, 12.5vw, 250px);
+    margin: clamp(-60px, -2.6vw, -30px) 0 clamp(-60px, -2.6vw, -30px) clamp(10px, 2.6vw, 50px);
+  }
+
+  .nav-cluster,
+  .nav-menu {
+    gap: clamp(4px, 2.2vw, 2rem);
+  }
+
+  .nav-item > a {
+    font-size: clamp(1.55rem, 0.4rem + 3vw, 2.4rem);
+    padding-left: clamp(6px, 2.3vw, 1.5rem);
+    padding-right: clamp(6px, 2.3vw, 1.5rem);
+  }
+
+  .nav-item > a::after {
+    display: block !important;
+  }
+
+  .nav-item.active > a::after {
+    width: 80% !important;
+  }
+}
+
+/* Rotating hero headline: scale with the screen so the longest phrase
+   ("Positive Reinforcement") always fits without clipping. */
+@media (min-width: 769px) {
+  .rotating-text,
+  .static-text {
+    font-size: clamp(2.6rem, 5.2vw, 4rem);
+  }
+
+  .hero-subheadline {
+    font-size: clamp(1.1rem, 0.55rem + 1.1vw, 1.35rem);
+  }
+}
+
+/* Page hero titles stay on one line and shrink to fit. */
+.page-hero h1 {
+  white-space: nowrap;
+  font-size: clamp(1.6rem, 6.4vw, 5.85rem) !important;
+}
+
+.page-hero .hero-subheadline {
+  font-size: clamp(1rem, 0.7rem + 1vw, 1.76rem) !important;
+}
+
+/* Section headings on service pages stay on one line. */
+.service-description h2,
+.service-benefits h3,
+.service-includes h3,
+.service-pricing h3 {
+  white-space: nowrap;
+  font-size: clamp(1.45rem, 6vw, 2.5rem);
+}
+
+/* New class card */
+.new-class-card h2 {
+  white-space: nowrap;
+  font-size: clamp(1.2rem, 5.4vw, 2rem);
+}
+
+@media (max-width: 600px) {
+  .new-class-feature {
+    padding-left: var(--spacing-sm);
+    padding-right: var(--spacing-sm);
+  }
+
+  .new-class-card {
+    padding: var(--spacing-md);
+    border-left-width: 4px;
+  }
+
+  .new-class-card p {
+    font-size: 1rem;
+  }
+}
+
+/* Scent class page: keep the reserve box comfortable on phones */
+@media (max-width: 600px) {
+  .scent-reserve {
+    padding: var(--spacing-lg) var(--spacing-md);
+  }
+
+  .scent-reserve h3 {
+    font-size: 1.6rem;
+  }
+
+  .scent-reserve .scent-contact a {
+    display: inline-block;
+    word-break: break-word;
+  }
+}
+
+.scent-reserve h3 {
+  white-space: nowrap;
+  font-size: clamp(1.4rem, 3.4vw, 2rem);
+}
+
+/* About page family cards: columns never overflow, padding scales */
+.certifications-list {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.certification-item {
+  padding: var(--spacing-xl) clamp(0.75rem, 3vw, 4.5rem);
+}
+
+.certification-item h3 {
+  white-space: nowrap;
+  font-size: clamp(1.3rem, 2.2vw, 1.75rem);
+}
+
+@media (max-width: 1024px) {
+  .certifications-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .certifications-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .certification-item h3 {
+    font-size: clamp(1.3rem, 6vw, 1.75rem);
+  }
+}
+
+/* Service cards: compact, proportional text at every width */
+.service-card {
+  padding: clamp(1.25rem, 2.2vw, 3rem) clamp(0.75rem, 1.3vw, 1.5rem);
+}
+
+.service-card h3 {
+  font-size: clamp(1.35rem, 0.9rem + 0.9vw, 2rem);
+  margin-bottom: 0.5rem;
+}
+
+.service-card p {
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+  font-size: clamp(1rem, 0.75rem + 0.45vw, 1.2rem);
+  line-height: 1.55;
+}
+
+.service-icon-wrapper {
+  margin-bottom: clamp(0.5rem, 1vw, 1.25rem);
+}
+
+/* Keep the active-page underline close to the menu label */
+@media (min-width: 769px) {
+  .nav-item > a {
+    line-height: 1.35;
+  }
+}
+
+/* Services page: tighten the gap between the new class card and the service cards */
+.new-class-feature--services + .services-detail {
+  padding-top: var(--spacing-lg);
+}
+
+.new-class-feature--services + .services-detail .service-cards {
+  margin-top: 0;
+}
+
+/* Scent class page: intro lines match the body text size on phones */
+@media (max-width: 768px) {
+  .page-scent-behavior .scent-intro,
+  .page-scent-behavior .scent-location {
+    font-size: 1rem;
+  }
+}

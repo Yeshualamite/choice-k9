@@ -30,8 +30,13 @@
     updateWrapperWidth();
   }
   
-  // Initialize width
+  // Initialize width, then re-measure once web fonts load and on resize/zoom
   updateWrapperWidth();
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(updateWrapperWidth);
+  }
+  window.addEventListener('load', updateWrapperWidth);
+  window.addEventListener('resize', updateWrapperWidth);
   
   // Rotate every 3 seconds
   setInterval(rotateText, 3000);

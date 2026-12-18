@@ -2398,7 +2398,7 @@ img.fade-in-image {
 .philosophy-content a,
 .section-intro a,
 p a:not(.btn),
-li a:not(.btn) {
+main li a:not(.btn) {
   position: relative;
   display: inline;
   text-decoration: none;
@@ -2411,7 +2411,7 @@ li a:not(.btn) {
 .philosophy-content a:hover,
 .section-intro a:hover,
 p a:not(.btn):hover,
-li a:not(.btn):hover {
+main li a:not(.btn):hover {
   border-bottom-color: currentColor;
 }
 
@@ -2916,7 +2916,7 @@ body.page-consultation .page-hero p {
 
 .new-class-feature--services {
   background-color: var(--color-background);
-  padding: var(--spacing-2xl) var(--container-padding);
+  padding: var(--spacing-xl) var(--container-padding) 0;
 }
 
 .new-class-card {
