@@ -2236,3 +2236,385 @@ section {
 .static-text {
   line-height: 1.2;
 }
+
+/* ===================================
+   Laptop scaling, type consistency & layout polish (Dec 2026, round 3)
+   =================================== */
+
+/* Root size follows both screen width and height. Laptops with display
+   scaling (e.g. 125%) report a short viewport, so they get a smaller root;
+   full-size desktop screens stay near 17-18px. Tablets and phones keep 16px. */
+@media (min-width: 1100px) {
+  html {
+    font-size: clamp(14px, 0.3vw + 0.9vh + 2px, 18px) !important;
+  }
+}
+
+/* Body text follows the root instead of a fixed 22px */
+:root {
+  --font-size-base: 1.15rem !important;
+  --container-padding: clamp(1rem, 4vw, 3rem);
+}
+
+@media (max-width: 768px) {
+  :root {
+    --font-size-base: 1.05rem !important;
+  }
+}
+
+body {
+  font-size: var(--font-size-base);
+}
+
+/* One size per kind of text */
+main p,
+main li,
+.service-description p,
+.benefits-list li,
+.includes-list li,
+.trainer-bio p,
+.philosophy-content p,
+.philosophy-list li,
+.faq-item p,
+.policy-item p,
+.policy-item li,
+.scent-details-list li {
+  font-size: var(--font-size-base);
+}
+
+.page-scent-behavior .scent-intro,
+.page-scent-behavior .scent-location {
+  font-size: var(--font-size-base) !important;
+}
+
+.page-hero .hero-subheadline {
+  font-size: clamp(1.15rem, 0.9rem + 0.6vw, 1.4rem) !important;
+}
+
+.section-intro {
+  font-size: 1.2rem;
+}
+
+.service-card p,
+.testimonial-text,
+.certification-item p,
+.experience-card p,
+.specialization-item p,
+.quick-link-card p,
+.resource-card p,
+.new-class-card p {
+  font-size: 1.05rem;
+}
+
+.pricing-note,
+.cta-note,
+.price-details {
+  font-size: 1rem;
+}
+
+/* Italics only where something is singled out on purpose */
+.service-card p,
+.testimonial-text,
+.pricing-note,
+.quick-link-card p,
+.gallery-intro,
+.new-class-card .new-class-location {
+  font-style: normal !important;
+}
+
+/* Header: a bigger logo, slightly smaller menu text */
+:root {
+  --logo-h: clamp(52px, 5.2rem, 100px);
+}
+
+@media (min-width: 769px) {
+  .nav-item > a {
+    font-size: clamp(1.3rem, 0.3rem + 1.9vw, 1.95rem) !important;
+  }
+
+  .nav-container {
+    padding-left: clamp(1.5rem, 4.5vw, 5rem) !important;
+    padding-right: clamp(1.5rem, 4.5vw, 5rem) !important;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --logo-h: 50px;
+  }
+}
+
+/* Footer: comfortable side margins, columns spread across the width */
+.footer-container {
+  padding-left: clamp(1.25rem, 5vw, 4rem) !important;
+  padding-right: clamp(1.25rem, 5vw, 4rem) !important;
+  justify-items: start;
+}
+
+@media (min-width: 900px) {
+  .footer-container {
+    grid-template-columns: repeat(3, auto);
+    justify-content: space-between;
+  }
+}
+
+.footer-bottom {
+  padding-left: clamp(1.25rem, 5vw, 4rem);
+  padding-right: clamp(1.25rem, 5vw, 4rem);
+}
+
+/* Contact form: a readable column with real margins */
+.contact-form-wrapper {
+  max-width: 860px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(0.25rem, 3vw, 2rem);
+  padding-right: clamp(0.25rem, 3vw, 2rem);
+  box-sizing: border-box;
+}
+
+.contact-form {
+  padding: clamp(1.25rem, 3.5vw, 2.75rem);
+}
+
+.contact-form-wrapper h2 {
+  font-size: clamp(1.85rem, 1.1rem + 1.9vw, 3rem);
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+  font-size: 1rem;
+  padding: 0.75rem 1rem;
+}
+
+.contact-form label {
+  font-size: 0.95rem;
+}
+
+.contact-form textarea {
+  min-height: 150px;
+}
+
+/* New class card: heading on top, buttons beside the paragraph */
+.new-class-card {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: var(--spacing-xl);
+  row-gap: 0;
+  align-items: start;
+}
+
+.new-class-text {
+  display: contents;
+}
+
+.new-class-pill {
+  grid-column: 1 / -1;
+  justify-self: start;
+}
+
+.new-class-card h2 {
+  grid-column: 1 / -1;
+}
+
+.new-class-card p {
+  grid-column: 1;
+}
+
+.new-class-actions {
+  grid-column: 2;
+  grid-row: 3 / span 3;
+  align-self: start;
+  padding-top: 0.35rem;
+}
+
+@media (max-width: 900px) {
+  .new-class-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .new-class-actions {
+    grid-column: 1;
+    grid-row: auto;
+    margin-top: var(--spacing-md);
+    padding-top: 0;
+  }
+}
+
+/* Scent page reserve box: text on the left, contact card on the right */
+.scent-reserve {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: var(--spacing-xl);
+  align-items: center;
+  text-align: left;
+  padding: clamp(1.5rem, 4vw, 3rem);
+}
+
+.scent-reserve h3 {
+  text-align: left;
+  font-size: clamp(1.6rem, 1rem + 1.6vw, 2.4rem);
+  margin-bottom: var(--spacing-md);
+}
+
+.scent-reserve p,
+.scent-reserve-text p {
+  font-size: 1.3rem;
+  font-weight: 500;
+  max-width: none;
+  margin: 0 0 var(--spacing-sm);
+  text-align: left;
+}
+
+.scent-reserve-contact {
+  background: rgba(245, 241, 232, 0.96);
+  border-radius: var(--border-radius-lg);
+  padding: clamp(1.25rem, 2.5vw, 2rem);
+  text-align: center;
+  box-shadow: var(--shadow-md);
+}
+
+.scent-reserve .scent-reserve-contact p {
+  color: var(--color-text);
+  text-align: center;
+  margin: 0 0 0.35rem;
+}
+
+.scent-reserve .scent-reserve-label {
+  font-family: var(--font-family-accent);
+  font-size: 0.8rem !important;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-text-muted) !important;
+}
+
+.scent-reserve .scent-reserve-name {
+  font-family: var(--font-family-heading);
+  font-size: 1.35rem !important;
+  white-space: nowrap;
+  color: var(--color-primary) !important;
+}
+
+.scent-reserve .scent-reserve-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  margin-bottom: var(--spacing-md) !important;
+}
+
+.scent-reserve-links a {
+  font-family: var(--font-family-accent);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-primary);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.scent-reserve-links a:hover {
+  text-decoration: underline;
+}
+
+.scent-reserve .scent-reserve-contact .btn-primary {
+  background: var(--color-primary);
+  color: var(--color-cream);
+}
+
+.scent-reserve .scent-reserve-contact .btn-primary:hover {
+  background: var(--color-primary-dark);
+  color: var(--color-cream);
+}
+
+@media (max-width: 800px) {
+  .scent-reserve {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.scent-details-list a,
+.scent-location a {
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.new-class-card .new-class-meta {
+  font-size: 0.875rem;
+}
+
+.scent-reserve-links a {
+  min-height: 0;
+  line-height: 1.8;
+}
+
+.contact-form .checkbox-label input[type="checkbox"] {
+  min-height: 0;
+  height: 18px;
+  padding: 0;
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.checkbox-group {
+  margin-top: var(--spacing-xs);
+}
+
+.faq-item p,
+.policy-item p,
+.policy-item li {
+  font-size: var(--font-size-base) !important;
+}
+
+.scent-reserve .scent-reserve-links {
+  font-size: 1rem !important;
+}
+
+@media (max-width: 600px) {
+  .scent-reserve p,
+  .scent-reserve-text p {
+    font-size: 1.1rem;
+  }
+
+  .scent-reserve .scent-reserve-name {
+    font-size: 1.2rem !important;
+    white-space: normal;
+  }
+
+  .scent-reserve-contact {
+    padding: 1.25rem 1rem;
+  }
+}
+
+.contact-form .checkbox-label {
+  display: flex !important;
+  gap: 0.6rem;
+  align-items: center !important;
+  line-height: 1.4;
+}
+
+@media (max-width: 768px) {
+  .contact-form .form-row {
+    row-gap: 0 !important;
+    gap: 0 !important;
+  }
+
+  .contact-info-item p,
+  .contact-info-item a {
+    overflow-wrap: normal;
+    word-wrap: normal;
+    hyphens: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-info-item p {
+    font-size: 0.95rem;
+  }
+}
+
+/* About page quick links: compact cards instead of tall empty squares */
+.quick-link-card {
+  aspect-ratio: auto !important;
+  padding: clamp(1.5rem, 2.5vw, 2.25rem) 1.5rem !important;
+}
